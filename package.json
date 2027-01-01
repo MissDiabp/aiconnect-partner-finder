@@ -6,7 +6,8 @@
   "description": "Partner Finder demo: qualify B2B partners with TensorPass AI Connect.",
   "type": "module",
   "scripts": {
-    "start": "node server.mjs",
+    "build": "node --test test/*.test.mjs",
+    "start": "node preview.mjs",
     "qualify": "node cli.mjs",
     "test": "node --test test/*.test.mjs",
     "smoke": "node cli.mjs --offline examples/clinic.txt && node cli.mjs --offline examples/developer.txt && node cli.mjs --offline examples/platform.txt"
