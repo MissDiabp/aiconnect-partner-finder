@@ -1,0 +1,30 @@
+OFFLINE MOCK: not an AI Connect answer. No model was called.
+
+Vertical: Clinic and care provider (clinic, high confidence)
+Fit score: 83 / 100 (strong)
+
+Why:
+- Matched the Clinic and care provider playbook with high confidence.
+- Found 3 ICP signal word(s) from the playbook.
+- Outpatient, specialty, or occupational clinic with more than one site or a clear referral flow
+
+Value proposition:
+A clinic partner agreement that sends qualified patients or employer groups, with shared intake and a clear handoff, so both sides grow visits without buying ads on a single API key.
+
+Suggested commission model:
+Referral fee per completed first visit
+When: The clinic mainly needs new patients from a complementary partner.
+Terms: Fixed fee per attended first visit, paid monthly, with a 90 day clawback if the patient does not attend.
+
+First outreach draft:
+Hello Northstar Family Clinic team,
+
+I work on B2B partnerships and read your note: Northstar Family Clinic, 4 locations in Austin. Primary care and occupational health, 18 physicians, about 40,000 visits a year. Looking for referral partners and a cleaner intake ...
+
+A clinic partner agreement that sends qualified patients or employer groups, with shared intake and a clear handoff, so both sides grow visits without buying ads on a single API key.
+
+A first step could be a short call to test the referral fee per completed first visit on one live flow. Respect clinical time. Name the patient or employer flow. Ask for a 20 minute operations call, not a product demo.
+
+If that is useful, I can send a one page outline before we speak.
+
+Run the same description in the AI Connect chat for a live assessment on the visitor's own model.
