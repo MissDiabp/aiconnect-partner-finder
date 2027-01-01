@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Partner Finder: qualify B2B partners with AI Connect</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer DATA_SITE_KEY></script>
+  </head>
+  <body>
+    <main>
+      <p class="kicker">TensorPass AI Connect demo</p>
+      <h1>Partner Finder</h1>
+      <p class="lead">
+        Paste a short company description. The assistant reads this desk's partner playbooks
+        through MCP tools, then returns a fit score, a value proposition, a commission model,
+        and a first outreach draft. Each live answer runs on the visitor's own AI account
+        through AI Connect. This site holds no provider key.
+      </p>
+
+      <section class="grid" aria-label="Sample companies">
+        <article class="sample">
+          <h2>Clinic</h2>
+          <p id="sample-clinic">Northstar Family Clinic, 4 locations in Austin. Primary care and occupational health, 18 physicians, about 40,000 visits a year. Looking for referral partners and a cleaner intake handoff.</p>
+          <button type="button" data-copy="sample-clinic">Copy description</button>
+        </article>
+        <article class="sample">
+          <h2>Developer</h2>
+          <p id="sample-developer">Harbor and Pine Developments, mid-size residential developer in Riga and Tallinn. 3 active projects, 420 units. Works with brokers and wants co-marketing with home services at handover.</p>
+          <button type="button" data-copy="sample-developer">Copy description</button>
+        </article>
+        <article class="sample">
+          <h2>Platform</h2>
+          <p id="sample-platform">CareGrid, a clinic scheduling SaaS used by 200 outpatient clinics in DACH. Looking for distribution partners and an embedded assistant for patient FAQs.</p>
+          <button type="button" data-copy="sample-platform">Copy description</button>
+        </article>
+      </section>
+
+      <p class="note">
+        Connect AI Wallet, or sign in with OpenRouter in the chat. A TensorPass site key is optional
+        for this local demo: set <code>TENSORPASS_SITE_KEY</code> to turn on free answers when they
+        are available. With no wallet and no key, use the offline CLI:
+        <code>npm run qualify -- --offline examples/clinic.txt</code>
+      </p>
+      <p class="note offline">
+        The CLI output is a labeled offline mock. It is not an AI Connect answer.
+      </p>
+
+      <aiconnect-chat
+        variant="inline"
+        mcp="/api/mcp"
+        heading="Partner qualifier"
+        credit
+        system="You qualify B2B partners for a partnerships desk. The visitor pastes a short company description. Always call get_playbook for the matching vertical before you score. Use list_verticals, search_sample_leads, or get_sample_lead when they help. Reply in Markdown with these headings: Fit score (0 to 100), Why this score, Value proposition, Suggested commission model, First outreach draft. Be specific to the company. Do not invent private facts. Answer in the visitor's language."
+        suggestions='["Qualify Northstar Family Clinic in Austin, 4 sites, 18 physicians, occupational health contracts, looking for referral partners.", "Qualify Harbor and Pine Developments, 3 residential projects, 420 units, wants co-marketing at handover.", "Qualify CareGrid, clinic scheduling SaaS used by 200 outpatient clinics, wants an embedded patient FAQ assistant."]'
+        tool-labels='{"list_verticals": "Listing partner verticals", "get_playbook": "Reading the partner playbook", "search_sample_leads": "Searching sample leads", "get_sample_lead": "Reading a sample lead"}'
+      ></aiconnect-chat>
+
+      <footer>
+        Built by Diana Boronina as part of the TensorPass application.
+        AI Connect docs: <a href="https://tensorpass.app/docs">tensorpass.app/docs</a>.
+      </footer>
+    </main>
+    <script>
+      for (const button of document.querySelectorAll('[data-copy]')) {
+        button.addEventListener('click', async () => {
+          const text = document.getElementById(button.getAttribute('data-copy')).textContent.trim();
+          try {
+            await navigator.clipboard.writeText(text);
+            button.textContent = 'Copied';
+            setTimeout(() => {
+              button.textContent = 'Copy description';
+            }, 1200);
+          } catch {
+            button.textContent = 'Copy failed';
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

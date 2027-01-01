@@ -1,0 +1,1 @@
+CareGrid, a clinic scheduling SaaS used by 200 outpatient clinics in DACH. Looking for distribution partners and an embedded assistant for patient FAQs.

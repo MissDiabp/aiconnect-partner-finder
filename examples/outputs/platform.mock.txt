@@ -1,0 +1,30 @@
+OFFLINE MOCK: not an AI Connect answer. No model was called.
+
+Vertical: Software or marketplace platform (platform, high confidence)
+Fit score: 83 / 100 (strong)
+
+Why:
+- Matched the Software or marketplace platform playbook with high confidence.
+- Found 3 ICP signal word(s) from the playbook.
+- Product used by clinics, developers, brokers, or other B2B operators
+
+Value proposition:
+A platform partnership that lets the product offer an AI workflow on each customer's own model account, so the platform adds the feature without taking on inference cost or holding provider keys.
+
+Suggested commission model:
+Revenue share on referred subscriptions
+When: The platform introduces customers who then buy a paid partner plan.
+Terms: Share of first year subscription revenue, paid quarterly, with a named partner manager.
+
+First outreach draft:
+Hello CareGrid team,
+
+I work on B2B partnerships and read your note: CareGrid, a clinic scheduling SaaS used by 200 outpatient clinics in DACH. Looking for distribution partners and an embedded assistant for patient FAQs.
+
+A platform partnership that lets the product offer an AI workflow on each customer's own model account, so the platform adds the feature without taking on inference cost or holding provider keys.
+
+A first step could be a short call to test the revenue share on referred subscriptions on one live flow. Lead with the customer workflow and who pays for inference. Ask for a technical and partnerships call together.
+
+If that is useful, I can send a one page outline before we speak.
+
+Run the same description in the AI Connect chat for a live assessment on the visitor's own model.

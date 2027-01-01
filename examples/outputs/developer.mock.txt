@@ -1,0 +1,30 @@
+OFFLINE MOCK: not an AI Connect answer. No model was called.
+
+Vertical: Real estate developer (developer, high confidence)
+Fit score: 92 / 100 (strong)
+
+Why:
+- Matched the Real estate developer playbook with high confidence.
+- Found 4 ICP signal word(s) from the playbook.
+- Active residential or mixed use pipeline with units still to sell or lease
+
+Value proposition:
+A developer partnership that puts a trusted local service or buyer channel in front of households at reservation and handover, with co-branded materials and a tracked introduction.
+
+Suggested commission model:
+Introduction fee per reserved unit
+When: The partner introduces a buyer or tenant who then reserves a unit.
+Terms: Fee per completed reservation, paid after the cooling off period, capped per project.
+
+First outreach draft:
+Hello Harbor and Pine Developments team,
+
+I work on B2B partnerships and read your note: Harbor and Pine Developments, mid-size residential developer in Riga and Tallinn. 3 active projects, 420 units. Works with brokers and wants co-marketing with home services at hand...
+
+A developer partnership that puts a trusted local service or buyer channel in front of households at reservation and handover, with co-branded materials and a tracked introduction.
+
+A first step could be a short call to test the introduction fee per reserved unit on one live flow. Talk pipeline, absorption, and handover dates. Offer a project specific pilot, not a generic agency pitch.
+
+If that is useful, I can send a one page outline before we speak.
+
+Run the same description in the AI Connect chat for a live assessment on the visitor's own model.
