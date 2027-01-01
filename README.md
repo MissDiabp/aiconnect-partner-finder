@@ -33,20 +33,13 @@ npm install
 npm start
 ```
 
-Open [http://localhost:7108](http://localhost:7108).
+Open [http://localhost:7108](http://localhost:7108). The hosted site serves the same page and `/api/mcp`.
 
 Then connect an AI account in one of these ways:
 
 1. Install [AI Wallet](https://tensorpass.app/wallet) and approve this site in the chat.
 2. Sign in with OpenRouter from the chat. OpenRouter is offered on every AI Connect page.
-3. Optional: create a public TensorPass site key and start with it, so free answers and TensorPass sign in can turn on when they are available:
-
-```bash
-npx @tensorpass/aiconnect site-key localhost
-TENSORPASS_SITE_KEY=tpk_... npm start
-```
-
-The key is public. It belongs in the page, and it grants no provider access by itself. See [the site key](https://github.com/tensorpass/aiconnect#the-site-key).
+3. Optional: add a public TensorPass site key on the chat script as `data-site-key="tpk_..."`, so free answers and TensorPass sign in can turn on when they are available. The key is public. It belongs in the page, and it grants no provider access by itself. See [the site key](https://github.com/tensorpass/aiconnect#the-site-key).
 
 Copy one of the sample descriptions on the page, or paste your own, and ask the chat to qualify the company.
 
@@ -92,8 +85,11 @@ npm run smoke
 
 | Path | Role |
 | --- | --- |
-| `index.html` | The page and the `<aiconnect-chat>` element |
-| `server.mjs` | Static files and the MCP server at `/api/mcp` |
+| `public/index.html` | The page and the `<aiconnect-chat>` element |
+| `public/styles.css` | Page styles |
+| `api/mcp.mjs` | Hosted MCP endpoint at `/api/mcp` |
+| `preview.mjs` | Local preview server for the page and `/api/mcp` |
+| `mcp-handler.mjs` | Shared MCP request handler |
 | `partners.mjs` | Playbooks, sample leads, and tool handlers |
 | `offline.mjs` | Labeled mock qualifier used by the CLI |
 | `cli.mjs` | Offline CLI |

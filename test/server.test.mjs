@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { createPartnerServer } from '../server.mjs';
+import { createPartnerServer } from '../preview.mjs';
 
 function listen(server) {
   return new Promise((resolve) => {
@@ -22,6 +22,7 @@ test('server serves the page and answers MCP tools/list', async () => {
     assert.match(html, /mcp="\/api\/mcp"/);
     assert.match(html, /@tensorpass\/aiconnect-elements/);
     assert.doesNotMatch(html, /DATA_SITE_KEY/);
+    assert.doesNotMatch(html, /data-site-key/);
 
     const listed = await fetch(`http://127.0.0.1:${port}/api/mcp`, {
       method: 'POST',
